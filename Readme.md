@@ -1,7 +1,7 @@
 ## 14.12
 
 - eCampus kennenlernen (besonders Info-Center) 
-- 
+- Optional: Nachschlagen, was Git ist.
 
 ## Unterricht und Pausen
 
@@ -14,17 +14,3 @@
 - 14:05 - 15:35 Uhr - Aufgaben lösen, den Stoff wiederholen
 - 15:35 - 15:45 Uhr - Pause (10 Min)
 - 15:45 - 16:30 Uhr - Aufgaben lösen, den Stoff wiederholen
-
-
-
-
-
-
-
-
-
-
-
-
-- 
-
