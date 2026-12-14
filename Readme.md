@@ -1,5 +1,12 @@
 ## 14.12
 
+- Begrüßungsveranstaltung.
+- Tägicher Zugang zu der Teams-Besprechung.
+- eCampus: Kurs-Themenplan, Info-Center, Kontakt.
+- Das Repositorium für den Kurs. Readme.md.
+
+Aufgaben nach 14:05 Uhr:  
+
 - eCampus kennenlernen (besonders Info-Center) 
 - Optional: Nachschlagen, was Git ist.
 - Optional: Markdown. https://www.markdownlang.com/de/cheatsheet/
