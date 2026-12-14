@@ -2,7 +2,7 @@
 
 - Begrüßungsveranstaltung.
 - Tägicher Zugang zu der Teams-Besprechung.
-- eCampus: Kurs-Themenplan, Info-Center, Kontakt.
+- eCampus: Anwesenheitserfassung, Kurs-Themenplan, Info-Center, Kontakt.
 - Das Repositorium für den Kurs. Readme.md.
 
 Aufgaben nach 14:05 Uhr:  
