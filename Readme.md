@@ -4,7 +4,18 @@
 - Hardware
 - Software
 
+- Optional: https://support.microsoft.com/de-de/accessibility/windows/keyboard-shortcuts-in-windows
+
+- Editor verwenden
+- Windows bedienen
+
 - Dateien im Ordner 'tag01/'
+
+- Aufgaben für Nachmittag:
+
+    - Optional: Die echten Bilder der PC-Komponenten bei Wikipedia finden
+    - 'M03_arbeitsblatt_pc.md' aus dem Ordner 'tag01/'
+    - 'M05_windows_parcours' aus dem Ordner 'tag01/'
 
 
 ## 14.12
