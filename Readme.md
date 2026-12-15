@@ -1,5 +1,11 @@
 ## 15.12
 
+- Eingaben mit Maus und Tastatur
+- Hardware
+- Software
+
+- Dateien im Ordner 'tag01/'
+
 
 ## 14.12
 
