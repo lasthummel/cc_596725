@@ -4,6 +4,7 @@
 - Tägicher Zugang zu der Teams-Besprechung.
 - eCampus: Anwesenheitserfassung, Kurs-Themenplan, Info-Center, Kontakt.
 - Das Repositorium für den Kurs. Readme.md.
+- Ordner 'tag00/'
 
 Aufgaben nach 14:05 Uhr:  
 
