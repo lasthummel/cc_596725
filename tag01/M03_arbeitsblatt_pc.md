@@ -10,7 +10,7 @@ Trage für jede Komponente ihre Hauptaufgabe ein. Kreuze an, ob du sie an deinem
 
 | Komponente | Grundfunktion – mit eigenen Worten | S | B |
 |---|---|---|---|
-| Beispiel: Bildschirm | Zeigt Texte und Bilder an. | - | ja |
+| Beispiel: Bildschirm | Zeigt Texte und Bilder an. | X | X |
 | Tastatur |  |  |  |
 | Maus |  |  |  |
 | CPU (Prozessor) |  |  |  |

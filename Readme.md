@@ -8,15 +8,15 @@
 - Optional: https://support.microsoft.com/de-de/accessibility/windows/keyboard-shortcuts-in-windows
 
 - Editor verwenden
-- Windows bedienen. Start, Taskleiste
-- Programme unter Windows bedienen
+- Windows bedienen. Desktop, Start, Taskleiste
+- Programm-Fenster unter Windows bedienen
 
 - Dateien im Ordner 'tag01/'
 
 - Aufgaben für Nachmittag:
 
     - Optional: Die echten Bilder der PC-Komponenten bei Wikipedia finden
-    - 'M03_arbeitsblatt_pc.md' aus dem Ordner 'tag01/'
+    - 'M03_arbeitsblatt_pc.md' aus dem Ordner 'tag01/' (Lösung in 'M04_musterloesung_dozent.md')
     - 'M05_windows_parcours' aus dem Ordner 'tag01/'
 
 
