@@ -3,11 +3,13 @@
 - Eingaben mit Maus und Tastatur
 - Hardware
 - Software
+- PC-Komponente
 
 - Optional: https://support.microsoft.com/de-de/accessibility/windows/keyboard-shortcuts-in-windows
 
 - Editor verwenden
-- Windows bedienen
+- Windows bedienen. Start, Taskleiste
+- Programme unter Windows bedienen
 
 - Dateien im Ordner 'tag01/'
 
