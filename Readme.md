@@ -58,3 +58,8 @@ Aufgaben nach 14:05 Uhr:
 ## Allgemeine Infos
     
 - Kurs-Repo:  https://github.com/lasthummel/cc_596725
+
+- Ausbildung & Beruf - Rechte und Pflichten während der Berufsausbildung:
+
+https://www.bmbfsfj.bund.de/bmbfsfj/service/publikationen/ausbildung-und-beruf-267984
+
