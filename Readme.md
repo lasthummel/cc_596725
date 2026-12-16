@@ -1,3 +1,5 @@
+## 16.12
+
 ## 15.12
 
 - Eingaben mit Maus und Tastatur
@@ -18,7 +20,6 @@
     - Optional: Die echten Bilder der PC-Komponenten bei Wikipedia finden
     - 'M03_arbeitsblatt_pc.md' aus dem Ordner 'tag01/' (Lösung in 'M04_musterloesung_dozent.md')
     - 'M05_windows_parcours' aus dem Ordner 'tag01/'
-
 
 ## 14.12
 
