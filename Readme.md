@@ -1,5 +1,13 @@
 ## 16.12
 
+- Datei, Ordner, Dateiname, Erweiterung, Speicherort, Pfad
+- Explorer-Navigation, Ordnerstruktur, Erstellen, Umbenennen, Wiederfinden
+- Kopieren, Verschieben, Mehrfachauswahl, Verknüpfungen
+
+- Aufgabe für Nachmittag:
+    - 'M04-aufgabenblatt-a-kursablage.md' aus dem Ordner 'tag02/'
+
+
 ## 15.12
 
 - Eingaben mit Maus und Tastatur
