@@ -4,9 +4,9 @@
 - Explorer-Navigation, Ordnerstruktur, Erstellen, Umbenennen, Wiederfinden
 - Kopieren, Verschieben, Mehrfachauswahl, Verknüpfungen
 
-- Aufgabe für Nachmittag:
+- Aufgaben für Nachmittag:
     - 'M04-aufgabenblatt-a-kursablage.md' aus dem Ordner 'tag02/'
-
+    - Optional für die, die keine Begrüßungsveranstaltung haben: 'M09-weiderholung-dateien-kopieren.md'
 
 ## 15.12
 
