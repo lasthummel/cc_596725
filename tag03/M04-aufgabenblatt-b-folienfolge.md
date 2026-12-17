@@ -40,18 +40,6 @@ Die alte Liste `Am PC selbst ausprobieren / Dateien bewusst speichern / Ergebnis
 
 **Die Testfolie darf im Endzustand nicht mehr vorhanden sein.** Es gibt keine zweite, unveränderte Folie „So arbeiten wir“.
 
-## Zeitplanung als Orientierung
-
-| Zeitbedarf | Schritt |
-|---:|---|
-| 10 Min. | Folie „So arbeiten wir“ duplizieren |
-| 15 Min. | Kopie vollständig abändern |
-| 10 Min. | „Unsere Themen“ auf Position 2 verschieben |
-| 15 Min. | Testfolie einfügen, entfernen, speichern und erneut öffnen |
-| 20 Min. | Sollvergleich, ggf. Partnerkontrolle |
-| 10 Min. | Fehler korrigieren |
-| 10 Min. | Gemeinsame Schlusskontrolle und Begriffe |
-
 ## Selbstkontrolle – nach Übung B
 
 - [ ] Ich habe die Folie „So arbeiten wir“ **dupliziert und die Kopie verändert**.
