@@ -6,6 +6,8 @@
 - Folien erstellen, löschen, kopieren, duplizieren
 - Layout, Platzhalter
 
+- Dateien im Ordner 'tag03/'
+
 - Aufgaben für Nachmittag im Ordner 'tag03/':
     - 'M03-aufgabenblatt-a-willkommen.md'
     - 'M04-aufgabenblatt-b-folienfolge.md'
