@@ -1,3 +1,7 @@
+## 17.12
+    - noch eine Aufgabe im Ordner 'tag02': M05-aufgabenblatt-b-dateioperationen.md
+    - Zeit: bis 09:10 Uhr
+
 ## 16.12
 
 - Datei, Ordner, Dateiname, Erweiterung, Speicherort, Pfad
