@@ -2,7 +2,7 @@
 ## 17.12
 
 - PowerPoint starten
-- Präsentation erstellen
+- Präsentation erstellen, speichern, finden, öffnen
 - Folien erstellen, löschen, kopieren, duplizieren
 - Layout, Platzhalter
 
