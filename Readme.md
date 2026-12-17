@@ -1,6 +1,14 @@
+
 ## 17.12
-    - noch eine Aufgabe im Ordner 'tag02': M05-aufgabenblatt-b-dateioperationen.md
-    - Zeit: bis 09:10 Uhr
+
+- PowerPoint starten
+- Präsentation erstellen
+- Folien erstellen, löschen, kopieren, duplizieren
+- Layout, Platzhalter
+
+- Aufgaben für Nachmittag im Ordner 'tag03/':
+    - 'M03-aufgabenblatt-a-willkommen.md'
+    - 'M04-aufgabenblatt-b-folienfolge.md'
 
 ## 16.12
 
@@ -10,6 +18,7 @@
 
 - Aufgaben für Nachmittag:
     - 'M04-aufgabenblatt-a-kursablage.md' aus dem Ordner 'tag02/'
+    - 'M05-aufgabenblatt-b-dateioperationen.md'
     - Optional für die, die keine Begrüßungsveranstaltung haben: 'M09-weiderholung-dateien-kopieren.md'
 
 ## 15.12
