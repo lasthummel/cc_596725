@@ -9,6 +9,7 @@
 - Aufgaben für Nachmittag im Ordner 'tag03/':
     - 'M03-aufgabenblatt-a-willkommen.md'
     - 'M04-aufgabenblatt-b-folienfolge.md'
+- Lösung in 'Willkommen_im_Kurs_Loesung.pptx'
 
 ## 16.12
 
