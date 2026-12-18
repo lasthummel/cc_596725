@@ -19,6 +19,8 @@
 - Explorer-Navigation, Ordnerstruktur, Erstellen, Umbenennen, Wiederfinden
 - Kopieren, Verschieben, Mehrfachauswahl, Verknüpfungen
 
+- Dateien im Ordner 'tag02/'
+
 - Aufgaben für Nachmittag:
     - 'M04-aufgabenblatt-a-kursablage.md' aus dem Ordner 'tag02/'
     - 'M05-aufgabenblatt-b-dateioperationen.md'
@@ -51,7 +53,8 @@
 - Tägicher Zugang zu der Teams-Besprechung.
 - eCampus: Anwesenheitserfassung, Kurs-Themenplan, Info-Center, Kontakt.
 - Das Repositorium für den Kurs. Readme.md.
-- Ordner 'tag00/'
+
+- Dateien im Ordner 'tag00/'
 
 Aufgaben nach 14:05 Uhr:  
 
