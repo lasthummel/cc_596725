@@ -8,6 +8,7 @@
 
 - Aufgaben für Nachmittag im Ordner 'tag04/':
     - 'M05_arbeitsauftrag_folientexte_und_ansichten.md' mit 'M04_arbeitsalltag_unuebersichtlich.pptx'
+    - Lösung in der Datei 'Arbeitsalltag_ueberarbeitet.pptx'
 
 - Optional: Ordner 'vscode'
 
