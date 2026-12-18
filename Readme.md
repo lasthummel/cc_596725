@@ -1,8 +1,15 @@
 
 ## 18.12
 
-- Dateien im Ordner 'tag07/'
-- Aufgabe bis 11:50 Uhr: 'PowerPoint_Test_Tag04_Zoobesuch.md'
+- Dateien im Ordner 'tag04/'
+
+- Aufgabe 'PowerPoint_Test_Tag04_Zoobesuch.md'
+- Lösung in 'Zoobesuch_ueberarbeitet.pptx' im Ordner 'tag04'
+
+- Aufgaben für Nachmittag im Ordner 'tag04/':
+    - 'M05_arbeitsauftrag_folientexte_und_ansichten.md' mit 'M04_arbeitsalltag_unuebersichtlich.pptx'
+
+- Optional: Ordner 'vscode'
 
 ## 17.12
 
@@ -87,3 +94,4 @@ Aufgaben nach 14:05 Uhr:
 
 https://www.bmbfsfj.bund.de/bmbfsfj/service/publikationen/ausbildung-und-beruf-267984
 
+- Tipps zum Einrichten von VS Code: Ordner 'vscode'
