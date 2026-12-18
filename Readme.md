@@ -1,4 +1,9 @@
 
+## 18.12
+
+- Dateien im Ordner 'tag07/'
+- Aufgabe bis 11:50 Uhr: 'PowerPoint_Test_Tag04_Zoobesuch.md'
+
 ## 17.12
 
 - PowerPoint starten
