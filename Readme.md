@@ -14,6 +14,7 @@
 
 - Aufgabe für Nachmittag:
     - M04_arbeitsauftrag_ablaufgrafik.md
+    - Lösung in 'Kundenanfrage_Ablauf.md'
 
 ## 18.12
 
