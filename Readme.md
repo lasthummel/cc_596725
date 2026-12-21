@@ -1,3 +1,11 @@
+# Grundlagen EDV / Informationsverarbeitung
+
+## 21.12
+
+- Dateien im Ordner `tag05/`
+
+- Aufgabe für Nachmittag:
+    - M04_arbeitsauftrag_ablaufgrafik.md
 
 ## 18.12
 
