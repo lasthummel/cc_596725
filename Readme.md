@@ -2,12 +2,30 @@
 
 ## 21.12
 
+- Objekte in PowerPoint
+- Platzhalter, Textfelder, Formen, Verbinder
+- Prozessablauf darstellen
+- Form bearbeiten
+- Formtext bearbeiten
+- Formen anordnen (Ausrichten, Verteilen, Stapelreihenfolge)
+- Formen gruppieren
+
 - Dateien im Ordner `tag05/`
 
 - Aufgabe für Nachmittag:
     - M04_arbeitsauftrag_ablaufgrafik.md
 
 ## 18.12
+
+- Gestaltungsgrundsätze
+    - Lesbarkeit
+    - Konsistenz
+- Text markieren und formatieren
+- Native Aufzählungen
+- Ansichten verwenden
+    - Normalansicht
+    - Foliensortierung
+    - Bildschirmpräsentation
 
 - Dateien im Ordner 'tag04/'
 
