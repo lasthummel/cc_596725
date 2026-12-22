@@ -2,8 +2,16 @@
 
 ## 22.12
 
+- Bilder einfügen
+- Bilder bewusst auswählen
+- Bilder bearbeiten
+- Bilder zuschneiden
+
 - Dateien im Ordner 'tag06/'
     - Im Unterordner 'M04_bildmaterial' befinden sich Bilder
+
+- Aufgabe für Nachmittag:
+    - M04_Praxisaufgabe.md
 
 ## 21.12
 
