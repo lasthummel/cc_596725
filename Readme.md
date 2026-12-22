@@ -12,6 +12,7 @@
 
 - Aufgabe für Nachmittag:
     - M04_Praxisaufgabe.md
+    - Lösung in 'Buerobilder_Tag06.pptx'
 
 ## 21.12
 
