@@ -1,5 +1,10 @@
 # Grundlagen EDV / Informationsverarbeitung
 
+## 22.12
+
+- Dateien im Ordner 'tag06/'
+    - Im Unterordner 'M04_bildmaterial' befinden sich Bilder
+
 ## 21.12
 
 - Objekte in PowerPoint
