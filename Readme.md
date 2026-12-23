@@ -8,13 +8,13 @@
 
 - Dateien im Ordner 'tag07/'
 
-    - Aufgaben für Nachmittag:
-        - Optional. Fehlerhafte Präsentation korrigieren: 'M11_beispielpraesentation_arbeitsplatz_fehler.pptx' 
-            - Welche Folienfolge ist logisch?
-            - Sind Texte und Bild in der Vorführung gut erkennbar?
-            - Ist die Ablaufgrafik fachlich korrekt und verständlich?
-            - Weitere Fehler entdeckt?
-            
+- Aufgaben für Nachmittag:
+    - Optional. Fehlerhafte Präsentation korrigieren: 'M11_beispielpraesentation_arbeitsplatz_fehler.pptx' 
+        - Welche Folienfolge ist logisch?
+        - Sind Texte und Bild in der Vorführung gut erkennbar?
+        - Ist die Ablaufgrafik fachlich korrekt und verständlich?
+        - Weitere Fehler entdeckt?
+        
     - M05_arbeitsauftrag_bueroablauf.md
 
 - Für die Gruppenarbeit: 
