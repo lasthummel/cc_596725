@@ -14,8 +14,9 @@
         - Sind Texte und Bild in der Vorführung gut erkennbar?
         - Ist die Ablaufgrafik fachlich korrekt und verständlich?
         - Weitere Fehler entdeckt?
-        
+
     - M05_arbeitsauftrag_bueroablauf.md
+        - Lösung in M06
 
 - Für die Gruppenarbeit: 
     - M09_stichwortkarte_und_probelauf.md
