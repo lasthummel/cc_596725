@@ -1,5 +1,13 @@
 # Grundlagen EDV / Informationsverarbeitung
 
+## 23.12
+
+- Präsentation planen
+- Präsentation fertigstellen
+- Präsentation halten
+
+- Dateien im Ordner 'tag07/'
+
 ## 22.12
 
 - Bilder einfügen
